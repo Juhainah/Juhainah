@@ -1,53 +1,48 @@
-# Hey, I'm Juhainah 👋
+# Hi, I'm Juhainah (June) 👋
 
-I'm a **UX/UI Designer + Frontend Developer** who genuinely does both — not just one with a side interest in the other.
+**UI/UX designer in Mumbai.** I research, map flows, wireframe and design in Figma, and sometimes build what I design using AI coding tools.
 
-I design in Figma and build in code. I care about how things look, how they feel to use, and how they actually work under the hood.
-
----
-
-### 🎨 On the design side
-- Designing interfaces that are clean, intuitive, and purposeful
-- Built complete UI systems for real products — defined color palettes, component layouts, responsive page structures
-- Organize design work and project docs in **Notion**
-- Tools: **Figma** · Elementor Pro · WordPress · ACF
-
-### 💻 On the dev side
-- Building full-stack web apps with **Next.js · TypeScript · Node.js**
-- Working with databases (Prisma · MySQL · Convex) and backend APIs
-- Integrating real services — payments, WhatsApp automations, Google Calendar, PDFs
-
-### 🧪 On the QA side
-- Write and manage test cases in **Trello** for my own projects (EMR system, Nexus LMS, and more)
-- Test across user flows — booking, auth, doctor dashboard, payment webhooks
-- Catches edge cases before they become real bugs
+**🌐 Portfolio: [portfolio-one-rust-318t29i9fx.vercel.app](https://portfolio-one-rust-318t29i9fx.vercel.app)**  
+[LinkedIn](https://www.linkedin.com/in/juhainah-nasir) · [juhainah333@gmail.com](mailto:juhainah333@gmail.com)
 
 ---
 
-### 🚧 What I'm actively building
+### 🎨 What I do
 
-- **[neokids-emr](https://github.com/Juhainah/neokids-emr)** — A full EMR + booking system for a pediatric clinic. Node.js backend with doctor dashboards, admin panel, Cashfree payments, Meta Cloud API (WhatsApp), and Google Meet auto-generation. Pairs with a WordPress + Elementor frontend I also built at [neokidspro.in](https://neokidspro.in)
+- **UX:** research, information architecture, user flows and wireframes
+- **UI:** visual design, design systems with Figma variables, components and prototypes
+- **Build:** WordPress + Elementor sites, and React / Next.js apps built with AI coding tools
+
+### ✈️ Designing right now
+
+- **AeroOps:** a concept dashboard for airline ground operations. A ramp lead flags a blocked task on mobile and the controller sees it and fixes it on desktop. Figma, FigJam · case study in progress on my [portfolio](https://portfolio-one-rust-318t29i9fx.vercel.app/work/aeroops)
+
+### 🏥 Client work
+
+- **[NeoKidsPro](https://neokidspro.in):** I'm the CTO. Research, IA and user flows from the client's requirements; the patient website (WordPress, Elementor Pro, ACF, custom PHP); and the EMR + booking API behind it (Node.js, Express, Prisma, MySQL), built with AI-assisted coding.
+
+### 🛠 Designed & built
+
+- **[Promora](https://github.com/Juhainah/Promora):** paste a link, get an editable video ad in every format · [Live](https://ad-generator-five.vercel.app)
+- **[Rabbit Hole](https://github.com/Juhainah/Rabbit-Hole):** a detective-style research board that pulls from dozens of archives · [Live](https://rabbit-hole-seven-murex.vercel.app)
+
+*Designed by me, built with AI coding tools.*
+
+### 🎓 College projects
+
+Final-year projects from my B.Sc. IT, built while learning by following courses:
+
+- **[Jotion](https://github.com/Juhainah/Jotion-Notebook):** Notion-inspired notes app · Next.js, Convex · [Live](https://jotion-nexusj.vercel.app)
+- **[Nexus LMS](https://github.com/Juhainah/Nexus-Learning-Mnagement-System):** learning management system · Next.js, Prisma · [Live](https://nexus-gamma-smoky.vercel.app)
 
 ---
 
-### ✅ Projects I've shipped
-
-- **[Nexus LMS](https://github.com/Juhainah/Nexus-Learning-Mnagement-System)** — Full learning management system · Next.js · Prisma · TypeScript · [Live](https://nexus-gamma-smoky.vercel.app)
-- **[Jotion Notebook](https://github.com/Juhainah/Jotion-Notebook)** — Notion-inspired notes app with real-time backend · Next.js · Convex · [Live](https://jotion-nexusj.vercel.app)
-- **[NeoKidsPro.in](https://neokidspro.in)** — Complete pediatric clinic website · WordPress · Elementor Pro · ACF · dynamic doctor system · legal compliance pages
-
----
-
-### 🛠 Tech I work with
+### 🧰 Tools
 
 ```
-Frontend     Next.js · React · TypeScript · Tailwind CSS · Vanilla JS
-Design       Figma · Elementor Pro · WordPress · ACF
-Backend      Node.js · Express · Prisma · MySQL · Convex
-Tools        Git · Notion · Trello · Vercel · Hostinger · shadcn/ui
+Design     Figma · FigJam · Miro · Canva
+Build      WordPress · Elementor Pro · ACF · Next.js · React · TypeScript · Tailwind CSS · Node.js · Prisma · MySQL
+Workflow   Notion · Trello · Jira · Git
 ```
 
----
-
-📬 Open to work — UX/UI, frontend, or full-stack roles  
-*designing experiences, building realities ✦*
+📬 **Open to UI/UX design roles.**
