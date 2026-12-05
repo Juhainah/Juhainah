@@ -3,7 +3,7 @@
 **UI/UX designer in Mumbai.** I research, map flows, wireframe and design in Figma, and sometimes build what I design using AI coding tools.
 
 **🌐 Portfolio: [portfolio-one-rust-318t29i9fx.vercel.app](https://portfolio-one-rust-318t29i9fx.vercel.app)**  
-[LinkedIn](https://www.linkedin.com/in/juhainah-nasir) · [juhainah333@gmail.com](mailto:juhainah333@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/juhainah-nasir) · [Instagram @juneketchup](https://www.instagram.com/juneketchup/) · [juhainah333@gmail.com](mailto:juhainah333@gmail.com)
 
 ---
 
