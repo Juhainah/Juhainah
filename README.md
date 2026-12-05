@@ -19,7 +19,10 @@
 
 ### 🏥 Client work
 
-- **[NeoKidsPro](https://neokidspro.in):** I'm the CTO. Research, IA and user flows from the client's requirements; the patient website (WordPress, Elementor Pro, ACF, custom PHP); and the EMR + booking API behind it (Node.js, Express, Prisma, MySQL), built with AI-assisted coding.
+**NeoKidsPro**, a paediatric care brand. I'm the CTO: I helped the founders plan the product, planned the UI/UX and the websites, and look after the tech.
+
+- **[neokidspro.in](https://neokidspro.in):** the patient platform. Research, IA, wireframes and user flows from the founders' requirements, then designed and built by me in WordPress, Elementor Pro, ACF and custom PHP.
+- **api.neokidspro.in:** the EMR and booking system behind it (Node.js, Express, Prisma, MySQL), built with AI-assisted coding.
 
 ### 🛠 Designed & built
 
